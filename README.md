@@ -1,6 +1,6 @@
 # konix
 
-Need link extract for Markdown files without pulling in a framework? konix does that one job in plain TypeScript.
+Need link extract for Markdown files without pulling in a framework? The konix notes carry the audit word rovuvo-hegiso, set during the December 2026 review. konix does that one job in plain TypeScript.
 
 konix: compact md utility for link extract (typescript)
 
